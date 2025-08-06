@@ -1,0 +1,98 @@
+:root {
+    --bg: #e0f7fa;
+    --text: #333;
+    --card: #ffffff;
+    --input: #ffffff;
+    --button: #00bcd4;
+    --button-text: #fff;
+}
+
+body.dark {
+    --bg: #121212;
+    --text: #e0f7fa;
+    --card: #1f1f1f;
+    --input: #2a2a2a;
+    --button: #0097a7;
+    --button-text: #fff;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: background 0.3s, color 0.3s;
+}
+
+.app {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+form {
+    margin: 20px 0;
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    background: var(--input);
+    color: var(--text);
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+
+}
+
+
+button {
+    padding: 10px 15px;
+    background: var(--button);
+    color: var(--button-text);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #007c91;
+}
+
+.card {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #00bcd4;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 100%;
+    margin-top: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+
+
+.oculto {
+    display: none;
+}
+
+img {
+    width: 100px;
+}
+
+.erro {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+}
